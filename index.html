@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adiva — Handcrafted Jewellery, Made to be Treasured</title>
+<meta name="description" content="Handcrafted kundan, meenakari and oxidised jewellery from Adiva. Made in India, priced to be worn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/adiva.css">
+</head>
+<body>
+
+<!-- ============================================================ ANNOUNCE -->
+<div class="announce">
+  <div class="announce__track">
+    <div class="announce__item is-active">Handcrafted jewellery, made to be treasured</div>
+    <div class="announce__item">Free shipping on orders above Rs. 999</div>
+    <div class="announce__item">Extra 10% off on prepaid orders</div>
+  </div>
+</div>
+
+<!-- ============================================================== HEADER -->
+<header class="header header--over">
+  <div class="container">
+    <div class="header__bar">
+      <div class="header__left">
+        <button class="icon-btn" data-open="nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/></svg>
+        </button>
+      </div>
+      <a class="header__logo" href="index.html" aria-label="Adiva — home">
+        <img src="assets/adiva-logo.png" alt="Adiva" width="118" height="139">
+      </a>
+      <div class="header__right">
+        <button class="icon-btn" data-search-toggle aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="icon-btn" href="#" aria-label="Account">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.75"/><path d="M5.25 20c.75-3.5 3.5-5.25 6.75-5.25s6 1.75 6.75 5.25"/></svg>
+        </a>
+        <a class="icon-btn" href="#" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg>
+        </a>
+        <button class="icon-btn" data-open="cart" aria-label="Cart, 2 items">
+          <svg viewBox="0 0 24 24"><path d="M4.75 7.75h14.5l-1 12.5H5.75l-1-12.5Z"/><path d="M8.75 10V6a3.25 3.25 0 0 1 6.5 0v4"/></svg>
+          <span class="icon-btn__count">2</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================== SEARCH -->
+<div class="search-panel" id="search" role="dialog" aria-label="Search">
+  <div class="container">
+    <div class="search-field">
+      <label class="visually-hidden" for="q">Search</label>
+      <input id="q" type="search" placeholder="Search for jewellery, sets, earrings…" autocomplete="off">
+      <button aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+    </div>
+    <div class="search-terms">
+      <span>Popular searches</span>
+      <a href="#">Jewellery sets</a><a href="#">Kundan</a><a href="#">Oxidised</a>
+      <a href="#">Bridal chokers</a><a href="#">Meenakari</a><a href="#">Under Rs. 999</a>
+    </div>
+    <div style="text-align:center;margin-top:var(--sp-6)">
+      <button class="btn btn--outline btn--sm" data-close>Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- =============================================================== DRAWER -->
+<div class="drawer" id="nav" role="dialog" aria-label="Menu">
+  <div class="drawer__screen"></div>
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <img src="assets/adiva-logo.png" alt="Adiva" width="96" style="width:96px">
+      <button class="icon-btn" data-close aria-label="Close menu">
+        <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body">
+      <ul class="nav-list">
+        <li><a href="#">New In</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li>
+          <button data-toggle="sub1" aria-expanded="false">Shop by Category
+            <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-sub" id="sub1">
+            <a href="#">Jewellery Sets</a><a href="#">Chokers</a><a href="#">Long Necklaces</a>
+            <a href="#">Necklace Sets</a><a href="#">Earrings</a>
+          </div>
+        </li>
+        <li>
+          <button data-toggle="sub2" aria-expanded="false">Shop by Style
+            <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="nav-sub" id="sub2">
+            <a href="#">Kundan</a><a href="#">Meenakari</a><a href="#">Oxidised</a>
+            <a href="#">American Diamond</a><a href="#">Temple</a><a href="#">Pearl</a>
+          </div>
+        </li>
+        <li><a href="#">Bridal</a></li>
+        <li><a href="#">Gifting</a></li>
+        <li><a href="about.html">Our Story</a></li>
+      </ul>
+      <div class="drawer__meta">
+        <a href="#"><svg viewBox="0 0 24 24"><path d="M2.75 6.75h11.5v9.5H2.75zM14.25 10.25h3.5l3 3v3h-6.5"/><circle cx="6.5" cy="17.75" r="1.75"/><circle cx="17" cy="17.75" r="1.75"/></svg> Track your order</a>
+        <a href="#"><svg viewBox="0 0 24 24"><path d="M4 9.5A8.25 8.25 0 1 1 3.75 14"/><path d="M3.5 5v4.75H8.25"/></svg> Returns &amp; exchange</a>
+        <a href="contact.html"><svg viewBox="0 0 24 24"><path d="M4.75 6.75h14.5v10.5H4.75z"/><path d="m5 7 7 5.5L19 7"/></svg> Contact us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========================================================== CART DRAWER -->
+<div class="drawer drawer--right" id="cart" role="dialog" aria-label="Cart">
+  <div class="drawer__screen"></div>
+  <div class="drawer__panel">
+    <div class="drawer__head">
+      <h4>Your bag (2)</h4>
+      <button class="icon-btn" data-close aria-label="Close cart">
+        <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer__body">
+      <p style="font-size:13px;color:var(--grey-light);margin-bottom:var(--sp-2)">You're Rs. 251 away from free shipping</p>
+      <div style="height:5px;background:var(--hairline);border-radius:99px;overflow:hidden;margin-bottom:var(--sp-6)">
+        <div style="width:75%;height:100%;background:var(--gold)"></div>
+      </div>
+      <div style="display:flex;gap:var(--sp-4);padding-bottom:var(--sp-5);border-bottom:1px solid var(--hairline)">
+        <img src="assets/js123-01.jpg" alt="" style="width:82px;height:104px;object-fit:cover;border-radius:var(--r-sm)">
+        <div style="flex:1">
+          <b style="display:block;font-size:14px;color:var(--charcoal);font-weight:500">Kundan Choker Set with Maang Tikka</b>
+          <span style="font-size:13px;color:var(--grey-light)">White</span>
+          <div style="margin-top:var(--sp-3);color:var(--charcoal);font-weight:600">Rs. 599.00</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:var(--sp-4);padding-block:var(--sp-5)">
+        <img src="assets/js88-01.jpg" alt="" style="width:82px;height:104px;object-fit:cover;border-radius:var(--r-sm)">
+        <div style="flex:1">
+          <b style="display:block;font-size:14px;color:var(--charcoal);font-weight:500">Kundan, Pearl &amp; Bead Meenakari Choker Set</b>
+          <span style="font-size:13px;color:var(--grey-light)">Maroon</span>
+          <div style="margin-top:var(--sp-3);color:var(--charcoal);font-weight:600">Rs. 749.00</div>
+        </div>
+      </div>
+    </div>
+    <div class="drawer__foot">
+      <div style="display:flex;justify-content:space-between;margin-bottom:var(--sp-4)">
+        <span>Subtotal</span><b style="color:var(--charcoal)">Rs. 1,348.00</b>
+      </div>
+      <a class="btn btn--primary btn--full" href="#">Checkout</a>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ================================================================= HERO -->
+<section class="hero">
+  <div class="hero__slide">
+    <img src="assets/adiva-model-1.jpg" alt="Adiva handcrafted jewellery" fetchpriority="high">
+  </div>
+  <div class="hero__content">
+    <div class="container">
+      <div class="hero__inner">
+        <span class="eyebrow">New collection</span>
+        <h1>Jewellery made to be treasured</h1>
+        <p>Handcrafted kundan, meenakari and oxidised pieces — made in India, priced to be worn.</p>
+        <a class="btn btn--light" href="#bestsellers">Shop bestsellers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CATEGORY -->
+<section class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Curated for you</span>
+      <h2>Shop by category</h2>
+    </div>
+    <div class="cat-rail" data-stagger>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js123-01.jpg" alt="" loading="lazy"></span><span>Jewellery Sets</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js88-01.jpg" alt="" loading="lazy"></span><span>Chokers</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js210-01.jpg" alt="" loading="lazy"></span><span>Long Necklaces</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js38-01.jpg" alt="" loading="lazy"></span><span>Kundan</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js93-mt-01.jpg" alt="" loading="lazy"></span><span>Meenakari</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js133-01.jpg" alt="" loading="lazy"></span><span>Oxidised</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js146-01.jpg" alt="" loading="lazy"></span><span>American Diamond</span></a>
+      <a class="cat" href="#" data-reveal><span class="cat__media"><img src="assets/js194-mt-01.jpg" alt="" loading="lazy"></span><span>Bridal</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================================= BESTSELLERS -->
+<section class="section section--ivory" id="bestsellers">
+  <div class="container">
+    <div class="section-head section-head--split" data-reveal>
+      <div>
+        <span class="eyebrow">Most loved</span>
+        <h2>Our best sellers</h2>
+      </div>
+      <a class="link-more" href="#">View all</a>
+    </div>
+    <div class="p-grid" data-stagger>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js3-01.jpg" alt="Gold-Plated Sea Green Meenakari Jewellery Set" loading="lazy">
+          <img src="assets/js3-02.jpg" alt="" loading="lazy">
+        </a>
+        <span class="card__badge">80% off</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Gold-Plated Sea Green Stone Studded Meenakari Jewellery Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.8 (126)</div>
+        <div class="card__price"><b>Rs. 499</b><s>Rs. 2,499</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:#9fd8c8"></i><i style="background:#f2b8c6"></i></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js3-pk-01.jpg" alt="Gold-Plated Pink Stone Meenakari Jewellery Set" loading="lazy">
+          <img src="assets/js3-pk-02.jpg" alt="" loading="lazy">
+        </a>
+        <span class="card__badge">80% off</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Gold-Plated Pink Stone Studded Meenakari Jewellery Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.9 (88)</div>
+        <div class="card__price"><b>Rs. 499</b><s>Rs. 2,499</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:#f2b8c6"></i><i style="background:#9fd8c8"></i></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js15-01.jpg" alt="Silver-Plated Pink Stone Peacock Oxidised Set" loading="lazy">
+          <img src="assets/js15-02.jpg" alt="" loading="lazy">
+        </a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Silver-Plated Pink Stone &amp; Pearl Peacock Oxidised Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.7 (54)</div>
+        <div class="card__price"><b>Rs. 899</b><s>Rs. 4,499</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:#f2b8c6"></i><i style="background:#2f7d54"></i></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js15-gn-01.jpg" alt="Silver-Plated Green Stone Peacock Oxidised Set" loading="lazy">
+          <img src="assets/js15-gn-02.jpg" alt="" loading="lazy">
+        </a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Silver-Plated Green Stone &amp; Pearl Peacock Oxidised Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.8 (191)</div>
+        <div class="card__price"><b>Rs. 899</b><s>Rs. 4,499</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:#2f7d54"></i><i style="background:#f2b8c6"></i></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js38-01.jpg" alt="Dual-Tone Rhodium Kundan &amp; CZ Set" loading="lazy">
+          <img src="assets/js38-02.jpg" alt="" loading="lazy">
+        </a>
+        <span class="card__badge">Bridal</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Dual-Tone Rhodium-Plated Kundan &amp; CZ Stone Studded Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.9 (37)</div>
+        <div class="card__price"><b>Rs. 1,999</b><s>Rs. 9,999</s><em>80% off</em></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js73-lct-01.jpg" alt="Gold-Plated LCT Kundan &amp; Pearl Set" loading="lazy">
+          <img src="assets/js73-lct-02.jpg" alt="" loading="lazy">
+        </a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Gold-Plated LCT Kundan Stone &amp; Pearl Handcrafted Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.6 (212)</div>
+        <div class="card__price"><b>Rs. 999</b><s>Rs. 4,999</s><em>80% off</em></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js88-01.jpg" alt="Kundan Pearl Bead Meenakari Choker Set" loading="lazy">
+          <img src="assets/js88-02.jpg" alt="" loading="lazy">
+        </a>
+        <span class="card__badge">Bestseller</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Gold-Plated Kundan Stone, Pearl &amp; Bead Meenakari Choker Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.9 (403)</div>
+        <div class="card__price"><b>Rs. 749</b><s>Rs. 3,749</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:#8d2233"></i><i style="background:#2f7d54"></i><i style="background:#b08d3e"></i></div>
+      </article>
+
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html">
+          <img src="assets/js93-mt-01.jpg" alt="Multicolour Kundan Meenakari Set" loading="lazy">
+          <img src="assets/js93-mt-02.jpg" alt="" loading="lazy">
+        </a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Gold-Plated Multicolour Kundan, Pearl &amp; Bead Meenakari Set</a></h3>
+        <div class="card__rating"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg> 4.8 (167)</div>
+        <div class="card__price"><b>Rs. 749</b><s>Rs. 3,749</s><em>80% off</em></div>
+        <div class="card__swatches"><i style="background:linear-gradient(135deg,#8d2233 50%,#2f7d54 50%)"></i><i style="background:#8d2233"></i><i style="background:#2f7d54"></i></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================= SHOP THE LOOK -->
+<section class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">In motion</span>
+      <h2>Shop the look</h2>
+      <p>See how each piece catches the light before you buy it.</p>
+    </div>
+    <div class="reels" data-stagger>
+      <a class="reel" href="product.html" data-reveal>
+        <span class="reel__media">
+          <img src="assets/reel-js123-poster.jpg" alt="" loading="lazy">
+          <video src="assets/reel-js123.mp4" muted loop playsinline preload="none"></video>
+          <span class="reel__play"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7-4.5-7-4.5Z"/></svg></span>
+        </span>
+        <span class="reel__caption">Kundan Choker Set<b>Rs. 599</b></span>
+      </a>
+      <a class="reel" href="product.html" data-reveal>
+        <span class="reel__media">
+          <img src="assets/reel-js93-mt-poster.jpg" alt="" loading="lazy">
+          <video src="assets/reel-js93-mt.mp4" muted loop playsinline preload="none"></video>
+          <span class="reel__play"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7-4.5-7-4.5Z"/></svg></span>
+        </span>
+        <span class="reel__caption">Multicolour Meenakari<b>Rs. 749</b></span>
+      </a>
+      <a class="reel" href="product.html" data-reveal>
+        <span class="reel__media">
+          <img src="assets/reel-js88-poster.jpg" alt="" loading="lazy">
+          <video src="assets/reel-js88.mp4" muted loop playsinline preload="none"></video>
+          <span class="reel__play"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7-4.5-7-4.5Z"/></svg></span>
+        </span>
+        <span class="reel__caption">Maroon Pearl Choker<b>Rs. 749</b></span>
+      </a>
+      <a class="reel" href="product.html" data-reveal>
+        <span class="reel__media">
+          <img src="assets/reel-js15-gn-poster.jpg" alt="" loading="lazy">
+          <video src="assets/reel-js15-gn.mp4" muted loop playsinline preload="none"></video>
+          <span class="reel__play"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7-4.5-7-4.5Z"/></svg></span>
+        </span>
+        <span class="reel__caption">Green Peacock Oxidised<b>Rs. 899</b></span>
+      </a>
+      <a class="reel" href="product.html" data-reveal>
+        <span class="reel__media">
+          <img src="assets/reel-js133-poster.jpg" alt="" loading="lazy">
+          <video src="assets/reel-js133.mp4" muted loop playsinline preload="none"></video>
+          <span class="reel__play"><svg viewBox="0 0 24 24"><path d="M9 7.5v9l7-4.5-7-4.5Z"/></svg></span>
+        </span>
+        <span class="reel__caption">Maroon Oxidised Set<b>Rs. 839</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================== BUDGET -->
+<section class="section section--tight section--ivory">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Every occasion, every budget</span>
+      <h2>Shop by budget</h2>
+    </div>
+    <div class="budget" data-stagger>
+      <a href="#" data-reveal><small>Under</small><strong>Rs. 599</strong></a>
+      <a href="#" data-reveal><small>Under</small><strong>Rs. 999</strong></a>
+      <a href="#" data-reveal><small>Under</small><strong>Rs. 1499</strong></a>
+      <a href="#" data-reveal><small>Premium</small><strong>Rs. 1500+</strong></a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================== EDITORIAL -->
+<section class="editorial">
+  <img src="assets/js210-01.jpg" alt="22K gold-plated rajwadi jewellery" loading="lazy">
+  <div class="editorial__content">
+    <div class="container">
+      <div class="editorial__inner" data-reveal>
+        <span class="eyebrow">Our story</span>
+        <h2>An old craft, made for how you dress now</h2>
+        <p>Kundan set in lac, meena fired by hand, pearls strung to a length that sits right on the collarbone. Eight pairs of hands to a single choker.</p>
+        <a class="btn btn--light" href="about.html">About Adiva</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= DUO -->
+<section class="section">
+  <div class="container">
+    <div class="duo" data-stagger>
+      <a class="duo__item" href="#" data-reveal>
+        <img src="assets/js194-mt-01.jpg" alt="" loading="lazy">
+        <span class="duo__body">
+          <h3>The wedding edit</h3>
+          <p>Statement chokers for the season of celebrations</p>
+          <span class="link-more" style="color:#fff;border-color:#fff">Shop now</span>
+        </span>
+      </a>
+      <a class="duo__item" href="#" data-reveal>
+        <img src="assets/js15-gn-01.jpg" alt="" loading="lazy">
+        <span class="duo__body">
+          <h3>Everyday minimal</h3>
+          <p>Lightweight oxidised pieces for daily wear</p>
+          <span class="link-more" style="color:#fff;border-color:#fff">Shop now</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================== WHAT'S NEW -->
+<section class="section section--ivory">
+  <div class="container">
+    <div class="section-head section-head--split" data-reveal>
+      <div><span class="eyebrow">Just dropped</span><h2>What's new</h2></div>
+      <a class="link-more" href="#">View all</a>
+    </div>
+    <div class="p-grid" data-stagger>
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html"><img src="assets/js146-01.jpg" alt="" loading="lazy"><img src="assets/js146-02.jpg" alt="" loading="lazy"></a>
+        <span class="card__badge">New</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Silver-Plated Pink Stone &amp; American Diamond Set</a></h3>
+        <div class="card__price"><b>Rs. 1,949</b><s>Rs. 9,749</s><em>80% off</em></div>
+      </article>
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html"><img src="assets/js151-01.jpg" alt="" loading="lazy"><img src="assets/js151-02.jpg" alt="" loading="lazy"></a>
+        <span class="card__badge">New</span>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">Silver-Plated Blue Stone &amp; American Diamond Necklace Set</a></h3>
+        <div class="card__price"><b>Rs. 1,649</b><s>Rs. 8,249</s><em>80% off</em></div>
+      </article>
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html"><img src="assets/js210-01.jpg" alt="" loading="lazy"><img src="assets/js210-02.jpg" alt="" loading="lazy"></a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">22K Gold-Plated Meenakari Rajwadi Premium Jewellery Set</a></h3>
+        <div class="card__price"><b>Rs. 1,999</b><s>Rs. 9,999</s><em>80% off</em></div>
+      </article>
+      <article class="card" data-reveal>
+        <a class="card__media" href="product.html"><img src="assets/js218-gn-01.jpg" alt="" loading="lazy"><img src="assets/js218-gn-02.jpg" alt="" loading="lazy"></a>
+        <button class="card__wish" aria-label="Add to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.25S3.75 15.5 3.75 9.75a4.5 4.5 0 0 1 8.25-2.5 4.5 4.5 0 0 1 8.25 2.5c0 5.75-8.25 10.5-8.25 10.5Z"/></svg></button>
+        <div class="card__add"><button class="btn btn--primary btn--full btn--sm">Add to cart</button></div>
+        <h3 class="card__title"><a href="product.html">22K Gold-Plated Green Kundan Pearl Choker Set</a></h3>
+        <div class="card__price"><b>Rs. 1,665</b><s>Rs. 8,329</s><em>80% off</em></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= USP -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="usp" data-stagger>
+      <div class="usp__item" data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M2.75 6.75h11.5v9.5H2.75zM14.25 10.25h3.5l3 3v3h-6.5"/><circle cx="6.5" cy="17.75" r="1.75"/><circle cx="17" cy="17.75" r="1.75"/></svg>
+        <b>Free shipping</b><span>On all orders above Rs. 999</span>
+      </div>
+      <div class="usp__item" data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M4 9.5A8.25 8.25 0 1 1 3.75 14"/><path d="M3.5 5v4.75H8.25"/></svg>
+        <b>7-day returns</b><span>Unused, in its original box</span>
+      </div>
+      <div class="usp__item" data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M12 2.75 4.75 5.5v6c0 4.5 3 8 7.25 9.75 4.25-1.75 7.25-5.25 7.25-9.75v-6L12 2.75Z"/><path d="m8.75 11.75 2.25 2.25 4.25-4.5"/></svg>
+        <b>Secure payments</b><span>UPI, cards and cash on delivery</span>
+      </div>
+      <div class="usp__item" data-reveal>
+        <svg viewBox="0 0 24 24"><path d="M7 3.75h10L21.25 9 12 20.25 2.75 9 7 3.75ZM2.75 9h18.5M9 3.75 7.5 9l4.5 11.25L16.5 9 15 3.75"/></svg>
+        <b>Handcrafted quality</b><span>Skin-safe plating, made in India</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================================================== TESTIMONIALS -->
+<section class="section section--ivory">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">In their words</span>
+      <h2>Loved by thousands</h2>
+    </div>
+    <div class="quotes" data-stagger>
+      <blockquote class="quote" data-reveal>
+        <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg></div>
+        <p>The finish is far better than I expected at this price. Wore the choker to a wedding and three people asked where it was from.</p>
+        <cite>Priya S. — Verified buyer</cite>
+      </blockquote>
+      <blockquote class="quote" data-reveal>
+        <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg></div>
+        <p>Beautiful oxidised work, and it arrived in two days. The packaging alone makes it feel like a gift.</p>
+        <cite>Ananya R. — Verified buyer</cite>
+      </blockquote>
+      <blockquote class="quote" data-reveal>
+        <div class="quote__stars"><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2.5 2.9 6.2 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z"/></svg></div>
+        <p>Light enough to wear all evening. Three sets in and none of the plating has dulled.</p>
+        <cite>Meera K. — Verified buyer</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- =============================================================== INSTA -->
+<section class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">@adiva</span>
+      <h2>Adiva on Instagram</h2>
+    </div>
+    <div class="insta" data-stagger>
+      <a href="#" data-reveal><img src="assets/js123-02.jpg" alt="" loading="lazy"></a>
+      <a href="#" data-reveal><img src="assets/js88-02.jpg" alt="" loading="lazy"></a>
+      <a href="#" data-reveal><img src="assets/js210-02.jpg" alt="" loading="lazy"></a>
+      <a href="#" data-reveal><img src="assets/js146-02.jpg" alt="" loading="lazy"></a>
+      <a href="#" data-reveal><img src="assets/js93-gn-01.jpg" alt="" loading="lazy"></a>
+      <a href="#" data-reveal><img src="assets/js219-mt-01.jpg" alt="" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================== FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <img class="footer__logo" src="assets/adiva-logo-white.png" alt="Adiva">
+        <p>Handcrafted kundan, meenakari and oxidised jewellery, made in India by karigars who have worked the craft their whole lives. Meant to be worn, not saved for later.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.75"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14.5 8.5h2.25V5.5H14.5a3.5 3.5 0 0 0-3.5 3.5v2H9v3h2v6.5h3V14h2.25l.5-3H14v-1.5a1 1 0 0 1 .5-1Z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><rect x="2.75" y="6" width="18.5" height="12" rx="4"/><path d="m10.5 9.75 4.5 2.25-4.5 2.25v-4.5Z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M10 18.5 12 11m0 0a2.5 2.5 0 1 1 2.4-1.8"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">All jewellery</a></li>
+          <li><a href="#">Jewellery sets</a></li>
+          <li><a href="#">Chokers</a></li>
+          <li><a href="#">Kundan</a></li>
+          <li><a href="#">Oxidised</a></li>
+          <li><a href="#">Bridal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="about.html">About Adiva</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+          <li><a href="#">Track your order</a></li>
+          <li><a href="#">Shipping policy</a></li>
+          <li><a href="#">Refund policy</a></li>
+          <li><a href="#">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get 10% off your first order</h4>
+        <p>Styling notes, early access and the occasional discount. No noise.</p>
+        <form class="footer__form" onsubmit="return false">
+          <label class="visually-hidden" for="nl">Email</label>
+          <input id="nl" type="email" placeholder="Enter your email" required>
+          <button class="btn btn--light" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__base">
+      <span>© 2026 Adiva. Handcrafted in India.</span>
+      <span>care@adiva.in &nbsp;·&nbsp; Mon–Sat, 10am–7pm IST</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/adiva.js" defer></script>
+</body>
+</html>
